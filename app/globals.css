@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-purple-brand: #3b0086;
+  --color-purple-deep: #2c0064;
+  --color-purple-tint: #f5f1fd;
+  --color-purple-line: #d6c4f2;
+  --color-purple-shot: #ece4fa;
+  --color-green-tint: #e9f6ec;
+  --color-green-brand: #10874a;
+  --color-ink: #17161a;
+  --color-ink-soft: #6b6a72;
+  --color-ink-faint: #9a99a2;
+  --color-hairline: #edecef;
+  --color-page: #eceae5;
+}
+
+html,
+body {
+  background: var(--color-page);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Horizontal shelves scroll, but never let the page itself scroll sideways. */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Diagonal hatch used for every product-image placeholder. */
+.shot {
+  background-color: var(--color-purple-shot);
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(59, 0, 134, 0.055) 0px,
+    rgba(59, 0, 134, 0.055) 1px,
+    transparent 1px,
+    transparent 9px
+  );
+}
