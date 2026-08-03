@@ -40,7 +40,7 @@ export const PROFILES: Profile[] = [
   },
   {
     id: "prajith",
-    name: "Prajith — single-category loyalist",
+    name: "Sudheer — single-category loyalist",
     blurb: "Deep loyalty to one brand, but it only sells in one aisle.",
     address: "H.no 202, Sri Sai Sumangal Residency",
     searchPlaceholder: "Search for chips, cola, namkeen...",
